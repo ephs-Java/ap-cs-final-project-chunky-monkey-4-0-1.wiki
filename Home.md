@@ -1,1 +1,1 @@
-Welcome to the ap-cs-final-project-chunky-monkey-4-0-1 wiki!
+Our plan is to take a robot and make it draw shapes or letters.
