@@ -1,0 +1,2 @@
+We were able to build the robot and control it manually, and now we are trying to find a way to program it. We are also trying different Arduino boards to see if we can better program one of those to work better than our current situation. 
+Our goal for week 2 is to work on programming some more and to hopefully make progress on that front.
